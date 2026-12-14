@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1357-apply-discount-every-n-orders](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/2747-count-zero-request-servers) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0015-3sum) |
 | [0057-insert-interval](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0057-insert-interval) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
