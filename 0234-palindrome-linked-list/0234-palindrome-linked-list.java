@@ -1,40 +1,45 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 class Solution {
-    public ListNode reverse(ListNode head) {
-        ListNode prev = null;
-        ListNode curr = head;
-        while (curr != null) {
-            ListNode next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-        return prev;
-        // 2 -> null
-    }
-
-    public ListNode findMiddle(ListNode head) {
+    public ListNode findMid(ListNode head) {
         ListNode sp = head;
         ListNode fp = head;
         while (fp.next != null && fp.next.next != null) {
             sp = sp.next;
             fp = fp.next.next;
         }
-        return sp;
+        return sp.next;
     }
 
     public boolean isPalindrome(ListNode head) {
         if (head == null || head.next == null) {
             return true;
         }
-        ListNode middle = findMiddle(head);
-        ListNode secHalfS = reverse(middle.next);
-        ListNode firstHalfS = head;
-        while (secHalfS != null) {
-            if (firstHalfS.val != secHalfS.val) {
+        ListNode mid = findMid(head);
+        ListNode prev = null;
+        ListNode curr = mid;
+        while (curr != null) {
+            ListNode next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
+        }
+        ListNode st1 = prev;
+        ListNode st2 = head;
+        while (st1 != null && st2 != null) {
+            if (st1.val != st2.val) {
                 return false;
             }
-            firstHalfS = firstHalfS.next;
-            secHalfS = secHalfS.next;
+            st1 = st1.next;
+            st2 = st2.next;
         }
         return true;
     }
