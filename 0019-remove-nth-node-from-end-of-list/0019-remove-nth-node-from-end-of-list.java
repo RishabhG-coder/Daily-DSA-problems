@@ -1,25 +1,32 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-        if (head.next == null) {
-            return null;
-        }
-        int sz = 0;
+
+        int size = 0;
         ListNode curr = head;
         while (curr != null) {
+            size++;
             curr = curr.next;
-            sz++;
         }
-        if (sz == n) {
-            return head.next;
+        int k = (size + 1) - n;
+        if (k == 1) {
+            head = head.next;
+            return head;
         }
-        int idx = sz - n;
-        ListNode prev = head;
-        int i = 1;
-        while (i != idx) {
-            prev = prev.next;
-            i++;
+        curr = head;
+        for (int i = 1; i <= (k - 2); i++) {
+            curr = curr.next;
         }
-        prev.next = prev.next.next;
+        curr.next = curr.next.next;
         return head;
     }
 }
