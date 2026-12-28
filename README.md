@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [2747-count-zero-request-servers](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0015-3sum) |
 | [0057-insert-interval](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0057-insert-interval) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1004-max-consecutive-ones-iii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1267-count-servers-that-communicate](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Depth-First Search
 |  |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RishabhG-coder/Daily-DSA-problems/tree/master/1352-product-of-the-last-k-numbers) |
 ## Enumeration
 |  |
